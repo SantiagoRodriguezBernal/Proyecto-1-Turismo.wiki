@@ -13,4 +13,7 @@ Con Pre-Procesamiento: https://github.com/SantiagoRodriguezBernal/Proyecto-1-Tur
 Archivos Prediccion:
 
 Sin procesar: https://github.com/SantiagoRodriguezBernal/Proyecto-1-Turismo/blob/main/particion_prueba_estudiantes.csv
-Con Pre - Procesamiento: 
+Con Pre - Procesamiento: https://github.com/SantiagoRodriguezBernal/Proyecto-1-Turismo/blob/main/df_procesado_predecir.csv
+
+Resultado prediccion:
+https://github.com/SantiagoRodriguezBernal/Proyecto-1-Turismo/blob/main/Resultado_predicciones.csv
